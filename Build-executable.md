@@ -8,7 +8,7 @@ In this initial version we will use Visual Studio 2022
 
 Ejemplo fichero hbp para compilar con hbmk2 
 
-Example hbp file to compile with hbmk2 
+hbp file example to compile with hbmk2 
 
 ```php
 -n
