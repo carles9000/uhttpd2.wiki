@@ -76,6 +76,8 @@ RETURN 0
 
 ### Ejemplo Cuerpo/Body example
 
+Observa los diferentes tags y datas / Observe the different tags and data
+
 ```php
 <body>
 
