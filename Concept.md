@@ -146,6 +146,28 @@ retu nil
 | UServer( key )  | Retrieves the value of the key variable in a set of variables of server. If not specified, it returns an array with all the values.  | 
 | UGetIp()        | Retieves IP value |
 | ULoadHtml( cFileHtml, ... ) | From a function we can load an html page, preprocess its content and return it to the client. We can pass after the file name different variables. We can collect these variables from the html -> {{ pvalue(n) }} where n is the parameter number. We can pass a first parameter that is a hash and has a key named "name". We could retrieve this in this way: {{ pavalue(1)[ 'name' ] }}. The default html file will be in the project's \html folder, so if we want to load the \html\basic.html file, for example, we'll do ULoadHtml( 'basic.html' ) |
+| USetCookie( cKey, cValue, nSecs ) | Generate a cookie |
+| UGetCookie( cKey ) | Retrieves cookie value with name = key |
+| SetDirFiles( cFileName ) | If we want a file to be accessible from the web, we will need to indicate it on the server using this function. If we want to enable a folder, we will specify route name |
+| Route( cRoute, bAction ) | We define a route and what we want to do when it enters the server. If the second parameters is an html file it will load and display it. If the file has no extension, the server will check if it is a function and in that case it will execute it. | 
+| UIsAjax() | Retrieves if the request is made via Ajax |
+| UGetServer() | Retrieves server instance. Useful to retrieve and query values of server variables: cPathHtml, cPathLog, nTimeSession,... | 
+| USetStatusCode(nStatusCode) | Set status code | 
+| UAddHeader( cType, cValue ) | Set Header with type and value. Ex. UAddHeader("Content-Type", "application/json") |
+| UGetHeader( type ) | Retieves header |
+| URedirect(cURL, nCode) | Redirect to cUrl |
+| UWrite( ... ) | Write to the web the different values | 
+| UHtmlEncode(cString) | Encode web special characters | 
+| UHtmlDecode( cString ) | Decode web special characters | 
+| UUrlEncode(cString) | Encode url special characters | 
+
+
+
+
+
+
+
+
 
 
 
