@@ -87,6 +87,8 @@ These are the different methods of the oDom object that will help us to manipula
 | GetProc()               | Name of the process specified in the html with an event management tag. In our case we have defined 2 processes: exe_search and exe_clean  |
 | Set( id, value )        | We set in the DOM the value of the id with value  |
 | Get( id )               | Getter of the value of a Dom id  |
+| GetAll()                | Retrieves array of all values from dom. (Allways selector with data-live tag) |
+| Files()                 | Retrieves array values of uploaded files |
 | Enable( id )            | Activate control id  |
 | Disable( id )           | Desactiva control id  |
 | Visibility( id, value ) | Show/Hide control. Value == logic value o ‘toggle’  |
