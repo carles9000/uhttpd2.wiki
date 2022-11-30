@@ -28,6 +28,7 @@
 | data-live     | Control: the value and control can be manipulated from our backend in some process of the api  |
 | data-onclick  | Control event: name of the api process that will be executed in the 'click' event of a control  |
 | data-onchange | Control event: name of the api process that will be executed in the 'change' event   |
+| data-upload   | Used in button. We will put the id of the "file" type button, in the case of using one |
 
 
 Todos los ids de  los controles han de ir predefinidods por el id que define el dialogo mas un '-' 
