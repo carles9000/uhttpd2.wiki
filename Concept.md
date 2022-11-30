@@ -144,14 +144,7 @@ retu nil
 | UPost( key )    | Retrieves the value of the key variable in method POST. If not specified, it returns an array with all the values.  | 
 | UCookie( cKey ) | Retrieves the value of the key variable in method COOKIE. If not specified, it returns an array with all the values.  | 
 | UServer( key )  | Retrieves the value of the key variable in a set of variables of server. If not specified, it returns an array with all the values.  | 
-| UFiles()        | Retrieves array of uploaded updated. Structure:
-'Content-type': MIME of the file
-'success'	: File upload .t./.f.
-'error'		: message error 
-'filename' 	: Name of the file
-'ext' 		: File extension
-'size' 		: Size of the file
-'tmp_name' 	: Name of the temporary file located in /.tmp |
+| UFiles()        | Retrieves array of uploaded updated. Structure: 'Content-type': MIME of the file 'success'	: File upload t./.f. 'error'		: message error  'filename' 	: Name of the file 'ext' 		: File extension 'size' 		: Size of the file 'tmp_name' 	: Name of the temporary file located in /.tmp |
 | UGetIp()        | Retieves IP value |
 | ULoadHtml( cFileHtml, ... ) | From a function we can load an html page, preprocess its content and return it to the client. We can pass after the file name different variables. We can collect these variables from the html -> {{ pvalue(n) }} where n is the parameter number. We can pass a first parameter that is a hash and has a key named "name". We could retrieve this in this way: {{ pavalue(1)[ 'name' ] }}. The default html file will be in the project's \html folder, so if we want to load the \html\basic.html file, for example, we'll do ULoadHtml( 'basic.html' ) |
 | USetCookie( cKey, cValue, nSecs ) | Generate a cookie |
