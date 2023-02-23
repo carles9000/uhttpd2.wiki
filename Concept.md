@@ -163,9 +163,29 @@ retu nil
 | UUrlEncode(cString) | Encode url special characters | 
 
 
+### Config Server
+
+
+| Method/Prop.    | Description   |
+| --------------- | ------------- |
+| SetPort( nPort )| Where nPort is port. Default 80  |
+| Route( cRoute, bAction )| Define route: cRoute is key of route, bAction html file or function |
+| cSessionPath | Data. Default '/.sessions' |
+| cSessionName | Data. Default USESSID |
+| cSessionPrefix | Data. Default sess_ |
+| cSessionSeed | Data. Password |
+| nSessionExpired | Data. Default 3600 |
+| nSessionTime | Data. Default 3600 | 
+| nSessionLifeDays | Data. Days in server. Default 3 days. After collector will deleted session |
+| nSessionGarbage | Data. Max files session. After, will be executed recollector | 
+| lSessionCrypt | Data. Session encrypted. Default .F. |
 
 
 
+
+
+
+```
 
 
 
