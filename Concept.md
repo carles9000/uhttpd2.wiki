@@ -175,7 +175,6 @@ retu nil
 | cSessionPrefix | Data. Default sess_ |
 | cSessionSeed | Data. Password |
 | nSessionExpired | Data. Default 3600 |
-| nSessionTime | Data. Default 3600 | 
 | nSessionLifeDays | Data. Days in server. Default 3 days. After collector will deleted session |
 | nSessionGarbage | Data. Max files session. After, will be executed recollector | 
 | lSessionCrypt | Data. Session encrypted. Default .F. |
